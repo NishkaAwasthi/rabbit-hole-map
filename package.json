@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.0.0",
+    "express": "^5.1.0",
+    "node-fetch": "^2.7.0",
+    "reactflow": "^11.11.4"
+  },
+  "scripts": {
+    "start:server": "node server.js"
+  }
+}
